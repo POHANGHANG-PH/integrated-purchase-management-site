@@ -1,9 +1,9 @@
 {
   "status": "ok",
   "environment": "production",
-  "deployedAt": "2026-12-05T03:53:11.011Z",
+  "deployedAt": "2026-12-05T04:09:36.388Z",
   "sourceCommit": "4979ff0822aa3698fd5ce10d6d34f8025c49d328",
-  "workflowRunId": "47475513955",
+  "workflowRunId": "47477033310",
   "releaseContract": {
     "version": 6,
     "criticalFeatures": [
@@ -56,7 +56,7 @@
   },
   "releaseGuard": {
     "status": "verified",
-    "verifiedAt": "2026-12-05T03:59:54.652Z",
+    "verifiedAt": "2026-12-05T04:15:07.187Z",
     "contractVersion": 6,
     "criticalFeatures": [
       "purchase-planning-core",
@@ -107,18 +107,18 @@
       },
       {
         "path": "news/us-economic.json",
-        "bytes": 8895,
-        "sha256": "97c91b3afe63767f7888742cc61739c963ad97b46e611bcff8ce3b4c06c315e4"
+        "bytes": 8897,
+        "sha256": "6330151dbbe976ac836a1fdef0f9a4c1b088b5a925d5339acae51d52e3657bdd"
       },
       {
         "path": "news/telegram-briefing.json",
         "bytes": 2535,
-        "sha256": "13911a9539c3b202f57af70d6d0d91314a5881f0da19d34f52fe216c6dae4186"
+        "sha256": "3ea003290594f06a8a243a87fca584eb752e5e6460226e892ed93ecea405eea3"
       },
       {
         "path": "news/market-indicators.json",
-        "bytes": 40391,
-        "sha256": "70fa146ff9fc2f6a115c420fd01a797a85c0b46decdc76f2c34edecb043a92b8"
+        "bytes": 40541,
+        "sha256": "c05cca1a7650ddfbf1f149d10c5b8cab408a44ae34d3e8b3f08a70df4d18774d"
       },
       {
         "path": "news/breaking.json",
