@@ -1,9 +1,9 @@
 {
   "status": "ok",
   "environment": "production",
-  "deployedAt": "2026-12-07T04:19:19.042Z",
-  "sourceCommit": "583a3e1679ab33e50e324a1b5421df8f8f3d658e",
-  "workflowRunId": "47748306234",
+  "deployedAt": "2026-12-07T04:31:09.732Z",
+  "sourceCommit": "bfe1094265fc71b0187f61eb331876dd22caaf05",
+  "workflowRunId": "47749741363",
   "releaseContract": {
     "version": 6,
     "criticalFeatures": [
@@ -56,7 +56,7 @@
   },
   "releaseGuard": {
     "status": "verified",
-    "verifiedAt": "2026-12-07T04:26:15.448Z",
+    "verifiedAt": "2026-12-07T04:36:08.883Z",
     "contractVersion": 6,
     "criticalFeatures": [
       "purchase-planning-core",
@@ -71,9 +71,9 @@
     ],
     "artifacts": [
       {
-        "path": "assets/index-D6MsToS5.js",
-        "bytes": 576497,
-        "sha256": "1eb698e135854929cdce90c1c6d67c66ccfbf6ef25e6c95e81835d465138f04b"
+        "path": "assets/index-DLgBLF32.js",
+        "bytes": 577557,
+        "sha256": "05e9b927aef529368933f6c74d22e58446863cf22cb83e8ef467dd9394c6f47e"
       },
       {
         "path": "assets/index-BNCkEUc2.css",
@@ -81,14 +81,14 @@
         "sha256": "589ec111d6cc0d6a890b934f51798c6036221353674fbb0f84656f122e495259"
       },
       {
-        "path": "assets/NewsBreaking-38172-I9.js",
+        "path": "assets/NewsBreaking-oxsdLwmz.js",
         "bytes": 8343,
-        "sha256": "0f36f91efde53e98959450d9217ce79e6da960940b9d7b3360a1df87da278ea8"
+        "sha256": "2461201c812c02454c236b656d3fc388848e746dde38819822cb796efe98c024"
       },
       {
-        "path": "assets/PriceOverview-404mmyQO.js",
+        "path": "assets/PriceOverview-CsTv-UZL.js",
         "bytes": 10017,
-        "sha256": "770d284de7f77f6b128cf36c1e55e4be5114f4ae3f24f49a40c639231776f3ac"
+        "sha256": "098caff0fa9b6f5065e4186798f1f9781f344891f6cacc1866779229170328d1"
       },
       {
         "path": "assets/poscoPriceService-DZuKJbZA.js",
@@ -96,29 +96,29 @@
         "sha256": "381ebbf87afd80c0471c27def6de2f6b0d2926e5f69256dc3fa721789062cdf9"
       },
       {
-        "path": "assets/PoscoPriceCalculator-6abORez8.js",
+        "path": "assets/PoscoPriceCalculator-6LjJsvBk.js",
         "bytes": 26444,
-        "sha256": "5b98c49dda2bfdb17ee1dc9a6b00305afd9b6f8842699988d7a0ad562c3a868e"
+        "sha256": "b5383586602af41ec68f0de4e832c983c83ec543c32c7de0c40f50bbad455893"
       },
       {
-        "path": "assets/MarketPriceInformation-BJGPnCud.js",
+        "path": "assets/MarketPriceInformation-BbFwT5le.js",
         "bytes": 7498,
-        "sha256": "bd8db05818da7239d6ae230db00ab47857ae9325a4f4ad1fd2dfb90b9e4eafd3"
+        "sha256": "056f32cc2bcbff2cdd38e3b3234a79c0a3909c0f5d76cab87b617f300963c69f"
       },
       {
         "path": "news/us-economic.json",
         "bytes": 8897,
-        "sha256": "058bd99c1221f6b31937f8b0480896c16c435176830ee06e7d0f03581d8c696f"
+        "sha256": "b64d53f5ee79d8cc2cb6f2b4239089a6e39410ef9fdce884f3448a9723251df3"
       },
       {
         "path": "news/telegram-briefing.json",
         "bytes": 2537,
-        "sha256": "85899b8c7d768e5331fcf5bfd908c762f0687fdf43740e90dc9291bbf2d30124"
+        "sha256": "6bdee177ac6b84776efbfca168ae6945fae204fd8d2d3d3aeb12ca942ece7a75"
       },
       {
         "path": "news/market-indicators.json",
         "bytes": 40603,
-        "sha256": "5b8d3af3e613fbacafebc3d6ff481a526b8a2083ee90c8620b266b010d74b158"
+        "sha256": "5356f66297755ab1e2e83a8832899425442596421f462cc2fcf6bf6d46d81224"
       },
       {
         "path": "news/breaking.json",
