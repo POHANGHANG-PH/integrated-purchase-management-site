@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-18T01:59:44.569Z",
+  "collectedAt": "2026-12-18T02:25:21.503Z",
   "source": "naver-public-research-web",
   "update": {
-    "checkedAt": "2026-12-18T01:59:44.569Z",
+    "checkedAt": "2026-12-18T02:25:21.503Z",
     "updatedAt": "2026-12-17T23:17:28.238Z",
     "newAnalysisCount": 0
   },
@@ -16,7 +16,7 @@
         "윤여삼"
       ],
       "publishedDate": "2026-12-16",
-      "collectedAt": "2026-12-18T01:59:26.573Z",
+      "collectedAt": "2026-12-18T02:24:55.511Z",
       "sourceUrl": "https://stock.naver.com/research/debenture/11708",
       "pdfUrl": "https://stock.pstatic.net/stock-research/debenture/17/20261216_debenture_628469000.pdf",
       "topics": [
@@ -281,7 +281,7 @@
         "박상현"
       ],
       "publishedDate": "2026-12-15",
-      "collectedAt": "2026-12-18T01:59:26.573Z",
+      "collectedAt": "2026-12-18T02:24:55.511Z",
       "sourceUrl": "https://stock.naver.com/research/economy/14139",
       "pdfUrl": "https://stock.pstatic.net/stock-research/economy/61/20261215_economy_610558000.pdf",
       "topics": [
