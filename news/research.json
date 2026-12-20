@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-19T02:16:34.858Z",
+  "collectedAt": "2026-12-20T01:28:34.925Z",
   "source": "naver-public-research-web",
   "update": {
-    "checkedAt": "2026-12-19T02:16:34.858Z",
+    "checkedAt": "2026-12-20T01:28:34.925Z",
     "updatedAt": "2026-12-18T04:49:15.597Z",
     "newAnalysisCount": 0
   },
@@ -16,7 +16,7 @@
         "이상현"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-19T02:15:43.739Z",
+      "collectedAt": "2026-12-20T01:28:16.722Z",
       "sourceUrl": "https://stock.naver.com/research/invest/41185",
       "pdfUrl": "https://stock.pstatic.net/stock-research/invest/56/20261218_invest_945965000.pdf",
       "topics": [
@@ -136,7 +136,7 @@
         "나승두"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-19T02:15:43.739Z",
+      "collectedAt": "2026-12-20T01:28:16.722Z",
       "sourceUrl": "https://stock.naver.com/research/invest/41186",
       "pdfUrl": "https://stock.pstatic.net/stock-research/invest/64/20261218_invest_203233000.pdf",
       "topics": [
@@ -251,7 +251,7 @@
         "박윤철"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-19T02:15:43.739Z",
+      "collectedAt": "2026-12-20T01:28:16.722Z",
       "sourceUrl": "https://stock.naver.com/research/invest/41187",
       "pdfUrl": "https://stock.pstatic.net/stock-research/invest/61/20261218_invest_656584000.pdf",
       "topics": [
@@ -401,7 +401,7 @@
         "윤여삼"
       ],
       "publishedDate": "2026-12-16",
-      "collectedAt": "2026-12-19T02:15:43.739Z",
+      "collectedAt": "2026-12-20T01:28:16.722Z",
       "sourceUrl": "https://stock.naver.com/research/debenture/11708",
       "pdfUrl": "https://stock.pstatic.net/stock-research/debenture/17/20261216_debenture_628469000.pdf",
       "topics": [
@@ -666,7 +666,7 @@
         "박상현"
       ],
       "publishedDate": "2026-12-15",
-      "collectedAt": "2026-12-19T02:15:43.739Z",
+      "collectedAt": "2026-12-20T01:28:16.722Z",
       "sourceUrl": "https://stock.naver.com/research/economy/14139",
       "pdfUrl": "https://stock.pstatic.net/stock-research/economy/61/20261215_economy_610558000.pdf",
       "topics": [
