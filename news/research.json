@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-21T04:27:01.525Z",
+  "collectedAt": "2026-12-21T22:53:53.923Z",
   "source": "naver-public-research-web",
   "update": {
-    "checkedAt": "2026-12-21T04:27:01.525Z",
+    "checkedAt": "2026-12-21T22:53:53.923Z",
     "updatedAt": "2026-12-21T04:27:01.525Z",
-    "newAnalysisCount": 5
+    "newAnalysisCount": 0
   },
   "reports": [
     {
@@ -16,7 +16,7 @@
         "차영후"
       ],
       "publishedDate": "2026-12-21",
-      "collectedAt": "2026-12-21T04:26:19.645Z",
+      "collectedAt": "2026-12-21T22:53:00.887Z",
       "sourceUrl": "https://stock.naver.com/research/debenture/11722",
       "pdfUrl": "https://stock.pstatic.net/stock-research/debenture/63/20261221_debenture_375518000.pdf",
       "topics": [
@@ -148,7 +148,7 @@
         "문서현"
       ],
       "publishedDate": "2026-12-21",
-      "collectedAt": "2026-12-21T04:26:19.645Z",
+      "collectedAt": "2026-12-21T22:53:00.887Z",
       "sourceUrl": "https://stock.naver.com/research/economy/14153",
       "pdfUrl": "https://stock.pstatic.net/stock-research/economy/21/20261221_economy_355758000.pdf",
       "topics": [
@@ -276,7 +276,7 @@
         "김명실"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-21T04:26:19.645Z",
+      "collectedAt": "2026-12-21T22:53:00.887Z",
       "sourceUrl": "https://stock.naver.com/research/debenture/11717",
       "pdfUrl": "https://stock.pstatic.net/stock-research/debenture/61/20261218_debenture_745085000.pdf",
       "topics": [
@@ -404,7 +404,7 @@
         "고다영"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-21T04:26:19.645Z",
+      "collectedAt": "2026-12-21T22:53:00.887Z",
       "sourceUrl": "https://stock.naver.com/research/debenture/11721",
       "pdfUrl": "https://stock.pstatic.net/stock-research/debenture/21/20261218_debenture_98993000.pdf",
       "topics": [
@@ -540,7 +540,7 @@
         "김정현"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-21T04:26:19.645Z",
+      "collectedAt": "2026-12-21T22:53:00.887Z",
       "sourceUrl": "https://stock.naver.com/research/economy/14149",
       "pdfUrl": "https://stock.pstatic.net/stock-research/economy/39/20261218_economy_609973000.pdf",
       "topics": [
@@ -672,7 +672,7 @@
         "이상현"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-21T04:26:19.645Z",
+      "collectedAt": "2026-12-21T22:53:00.887Z",
       "sourceUrl": "https://stock.naver.com/research/invest/41185",
       "pdfUrl": "https://stock.pstatic.net/stock-research/invest/56/20261218_invest_945965000.pdf",
       "topics": [
@@ -792,7 +792,7 @@
         "나승두"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-21T04:26:19.645Z",
+      "collectedAt": "2026-12-21T22:53:00.887Z",
       "sourceUrl": "https://stock.naver.com/research/invest/41186",
       "pdfUrl": "https://stock.pstatic.net/stock-research/invest/64/20261218_invest_203233000.pdf",
       "topics": [
@@ -907,7 +907,7 @@
         "박윤철"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-21T04:26:19.645Z",
+      "collectedAt": "2026-12-21T22:53:00.887Z",
       "sourceUrl": "https://stock.naver.com/research/invest/41187",
       "pdfUrl": "https://stock.pstatic.net/stock-research/invest/61/20261218_invest_656584000.pdf",
       "topics": [
