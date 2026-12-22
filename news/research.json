@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-22T03:33:15.847Z",
+  "collectedAt": "2026-12-22T03:44:11.968Z",
   "source": "naver-public-research-web",
   "update": {
-    "checkedAt": "2026-12-22T03:33:15.847Z",
+    "checkedAt": "2026-12-22T03:44:11.968Z",
     "updatedAt": "2026-12-21T04:27:01.525Z",
     "newAnalysisCount": 0
   },
@@ -16,7 +16,7 @@
         "차영후"
       ],
       "publishedDate": "2026-12-21",
-      "collectedAt": "2026-12-22T03:32:53.458Z",
+      "collectedAt": "2026-12-22T03:43:40.911Z",
       "sourceUrl": "https://stock.naver.com/research/debenture/11722",
       "pdfUrl": "https://stock.pstatic.net/stock-research/debenture/63/20261221_debenture_375518000.pdf",
       "topics": [
@@ -148,7 +148,7 @@
         "문서현"
       ],
       "publishedDate": "2026-12-21",
-      "collectedAt": "2026-12-22T03:32:53.458Z",
+      "collectedAt": "2026-12-22T03:43:40.911Z",
       "sourceUrl": "https://stock.naver.com/research/economy/14153",
       "pdfUrl": "https://stock.pstatic.net/stock-research/economy/21/20261221_economy_355758000.pdf",
       "topics": [
@@ -276,7 +276,7 @@
         "김명실"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-22T03:32:53.458Z",
+      "collectedAt": "2026-12-22T03:43:40.911Z",
       "sourceUrl": "https://stock.naver.com/research/debenture/11717",
       "pdfUrl": "https://stock.pstatic.net/stock-research/debenture/61/20261218_debenture_745085000.pdf",
       "topics": [
@@ -404,7 +404,7 @@
         "고다영"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-22T03:32:53.458Z",
+      "collectedAt": "2026-12-22T03:43:40.911Z",
       "sourceUrl": "https://stock.naver.com/research/debenture/11721",
       "pdfUrl": "https://stock.pstatic.net/stock-research/debenture/21/20261218_debenture_98993000.pdf",
       "topics": [
@@ -540,7 +540,7 @@
         "김정현"
       ],
       "publishedDate": "2026-12-18",
-      "collectedAt": "2026-12-22T03:32:53.458Z",
+      "collectedAt": "2026-12-22T03:43:40.911Z",
       "sourceUrl": "https://stock.naver.com/research/economy/14149",
       "pdfUrl": "https://stock.pstatic.net/stock-research/economy/39/20261218_economy_609973000.pdf",
       "topics": [
